@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-logic-code"
+version = "0.1.0"
+description = "A python script node for ComfyUI"
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "comfyui-frontend-package>=1.25.0",
+    "numpy"
+]
+classifiers = [
+    "Operating System :: OS Independent"
+]

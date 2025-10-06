@@ -1,0 +1,329 @@
+{
+  "id": "781cd47f-e74e-4f9c-8f0c-55c8b89cb635",
+  "revision": 0,
+  "last_node_id": 11,
+  "last_link_id": 55,
+  "nodes": [
+    {
+      "id": 9,
+      "type": "PreviewAny",
+      "pos": [
+        2210,
+        1240
+      ],
+      "size": [
+        210,
+        88
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 49
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.62",
+        "Node name for S&R": "PreviewAny",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.2.2"
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 10,
+      "type": "PreviewAny",
+      "pos": [
+        2220,
+        1400
+      ],
+      "size": [
+        210,
+        88
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 55
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.62",
+        "Node name for S&R": "PreviewAny",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.2.2"
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 7,
+      "type": "Int",
+      "pos": [
+        1350,
+        1340
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            43
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "ComfyLiterals",
+        "ver": "bdddb08ca82d90d75d97b1d437a652e0284a32ac",
+        "Node name for S&R": "Int",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.2.2"
+        }
+      },
+      "widgets_values": [
+        "5"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "Int",
+      "pos": [
+        1350,
+        1460
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            44
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "ComfyLiterals",
+        "ver": "bdddb08ca82d90d75d97b1d437a652e0284a32ac",
+        "Node name for S&R": "Int",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.2.2"
+        }
+      },
+      "widgets_values": [
+        "1"
+      ]
+    },
+    {
+      "id": 11,
+      "type": "Float",
+      "pos": [
+        1320,
+        1620
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": [
+            53
+          ]
+        }
+      ],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "cnr_id": "ComfyLiterals",
+        "ver": "bdddb08ca82d90d75d97b1d437a652e0284a32ac",
+        "Node name for S&R": "Float"
+      },
+      "widgets_values": [
+        "2.5"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "CodeNode",
+      "pos": [
+        1730,
+        1350
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "INT",
+          "name": "anything14",
+          "type": "INT",
+          "link": 43
+        },
+        {
+          "label": "INT",
+          "name": "anything15",
+          "type": "INT",
+          "link": 44
+        },
+        {
+          "label": "FLOAT",
+          "name": "anything16",
+          "type": "FLOAT",
+          "link": 53
+        },
+        {
+          "label": "anything",
+          "name": "anything17",
+          "type": "*",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "result1",
+          "shape": 6,
+          "type": "*",
+          "links": [
+            49
+          ]
+        },
+        {
+          "name": "result2",
+          "type": "*",
+          "links": [
+            55
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CodeNode",
+        "logic_properties": {
+          "next_input_index": 17
+        },
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.2.2"
+        },
+        "returnAnalysis": {
+          "count": 2,
+          "types": [
+            "*",
+            "*"
+          ]
+        }
+      },
+      "widgets_values": [
+        "def exec(**kwargs):\n    # 处理输入参数\n    result1 = len(kwargs)  # 参数数量\n    result2 = sum([v for v in kwargs.values() if isinstance(v, (int, float))])  # 数值参数之和\n    return (result1,result2)"
+      ]
+    }
+  ],
+  "links": [
+    [
+      43,
+      7,
+      0,
+      5,
+      0,
+      "*"
+    ],
+    [
+      44,
+      6,
+      0,
+      5,
+      1,
+      "*"
+    ],
+    [
+      49,
+      5,
+      0,
+      9,
+      0,
+      "*"
+    ],
+    [
+      53,
+      11,
+      0,
+      5,
+      2,
+      "*"
+    ],
+    [
+      55,
+      5,
+      1,
+      10,
+      0,
+      "*"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ue_links": [],
+    "ds": {
+      "scale": 1.283902517749502,
+      "offset": [
+        -1115.4682853872255,
+        -1001.9754709981707
+      ]
+    },
+    "links_added_by_ue": [],
+    "frontendVersion": "1.27.7",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
